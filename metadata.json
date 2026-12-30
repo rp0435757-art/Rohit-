@@ -1,0 +1,6 @@
+{
+  "name": "InkFlow",
+  "description": "Your personal manga, manhwa, and manhua reader with online discovery, local CBZ & image import, and dual-mode webtoon/paged reading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
